@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-02",
+    "image": "images/panoramic-lounge.jpg",
+    "instagram": "https://www.instagram.com/p/DgcZ9dAGIiu/",
+    "facebook": "https://facebook.com/122125900623122482/posts/122131062021122482",
+    "fr": {
+      "title": "Le luxe des moments simples",
+      "text": "Un feu qui crépite, une lumière douce et une soirée qui prend son temps. Au Chalet L’Ardoise, le poêle à bois invite à savourer les moments simples après une journée en montagne.",
+      "alt": "Salon du Chalet L’Ardoise avec son poêle à bois"
+    },
+    "en": {
+      "title": "The luxury of simple moments",
+      "text": "A crackling fire, soft light and an evening with nowhere to hurry. At Chalet L’Ardoise, the wood-burning stove makes it easy to savour the simple moments after a day in the mountains.",
+      "alt": "Living room at Chalet L’Ardoise with its wood-burning stove"
+    },
+    "de": {
+      "title": "Der Luxus der einfachen Momente",
+      "text": "Ein knisterndes Feuer, sanftes Licht und ein Abend ohne Eile. Im Chalet L’Ardoise lädt der Holzofen dazu ein, nach einem Tag in den Bergen die einfachen Momente zu geniessen.",
+      "alt": "Wohnzimmer des Chalet L’Ardoise mit Holzofen"
+    },
+    "it": {
+      "title": "Il lusso dei momenti semplici",
+      "text": "Un fuoco scoppiettante, una luce soffusa e una serata senza fretta. Allo Chalet L’Ardoise, la stufa a legna invita a godersi i momenti semplici dopo una giornata in montagna.",
+      "alt": "Soggiorno dello Chalet L’Ardoise con stufa a legna"
+    }
+  },
+  {
     "date": "2026-11-21",
     "image": "images/chalet-summer.jpg",
     "instagram": "https://www.instagram.com/p/DgAxa62HDot/",
@@ -49,32 +75,6 @@
       "title": "Spazio per ciascuno",
       "text": "Quattro camere per un massimo di otto ospiti: stare insieme in famiglia o tra amici mantenendo il proprio spazio, a Mayens-de-Chamoson vicino a Ovronnaz.",
       "alt": "Camera dello Chalet L’Ardoise con due letti separati e rivestimenti in legno"
-    }
-  },
-  {
-    "date": "2026-11-13",
-    "image": "images/chalet-winter-view.jpg",
-    "instagram": "https://www.instagram.com/p/DfsLLa5jx1P/",
-    "facebook": "https://facebook.com/122125900623122482/posts/122129345535122482",
-    "fr": {
-      "title": "Une escapade dans les Alpes suisses",
-      "text": "Les paysages du Valais et le plaisir de se retrouver au chalet, jusqu’à huit voyageurs. Jacuzzi extérieur et sauna privatif disponibles en options payantes.",
-      "alt": "Vue hivernale depuis le jardin du Chalet L’Ardoise sur la vallée du Rhône et les montagnes"
-    },
-    "en": {
-      "title": "A Swiss Alps getaway",
-      "text": "Valais scenery and time together at the chalet, for up to eight guests. The outdoor hot tub and private sauna are available as paid optional extras.",
-      "alt": "Winter view from the garden of Chalet L’Ardoise over the Rhône Valley and mountains"
-    },
-    "de": {
-      "title": "Eine Auszeit in den Schweizer Alpen",
-      "text": "Walliser Landschaften und gemeinsame Zeit im Chalet für bis zu acht Gäste. Aussenwhirlpool und private Sauna sind gegen Aufpreis verfügbar.",
-      "alt": "Winterlicher Blick vom Garten des Chalet L’Ardoise auf das Rhonetal und die Berge"
-    },
-    "it": {
-      "title": "Una pausa nelle Alpi svizzere",
-      "text": "I paesaggi del Vallese e il piacere di ritrovarsi allo chalet, fino a otto ospiti. Jacuzzi esterna e sauna privata sono disponibili come extra a pagamento.",
-      "alt": "Vista invernale dal giardino dello Chalet L’Ardoise sulla valle del Rodano e sulle montagne"
     }
   }
 ]
